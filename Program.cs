@@ -264,7 +264,7 @@ namespace SortingTests
                 );
             }
 
-            File.WriteAllLines(filename, lines);
+            File.WriteAllLines(filename, lines, new System.Text.UTF8Encoding(true));
         }
 
         private static double CalculateDifference(double a, double b)
